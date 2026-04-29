@@ -1,0 +1,12 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "猜词游戏",
+    "navigationBarBackgroundColor": "#F5F2EC",
+    "backgroundColor": "#F0EEE6"
+  },
+  "usingComponents": {}
+}

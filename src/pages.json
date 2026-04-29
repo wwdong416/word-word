@@ -1,0 +1,19 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "猜词游戏",
+				"navigationBarBackgroundColor": "#F5F2EC",
+				"navigationBarTextStyle": "black"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "猜词游戏",
+		"navigationBarBackgroundColor": "#F5F2EC",
+		"backgroundColor": "#F0EEE6"
+	},
+	"uniIdRouter": {}
+}
